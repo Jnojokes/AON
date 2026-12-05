@@ -56,17 +56,15 @@ const SITE = {
   // Milano" e alle risposte AI su base geografica: senza geo, un
   // LocalBusiness/ProfessionalService è collocato solo dal testo dell'indirizzo.
   geo: { lat: 45.4642, lon: 9.19 },
-  since: '2018',
   // P. IVA: l'art. 7 del D.Lgs. 70/2003 la vuole facilmente accessibile.
   // Stava solo dentro l'informativa privacy; ora e' anche nel footer.
   vat: '02491850448',
   avatar: '/andrea.jpg',
   ogImage: '/media/og-cover.jpg',
-  // Testate confermate dal cliente (settembre 2026). Compaiono nell'header del
-  // sito, nella bio e nei dati strutturati: sono un segnale E-E-A-T, quindi la
-  // fonte di verita' e' settings.seo.bio dal pannello e questo resta il
-  // fallback se la bio venisse svuotata.
-  published: ['Vogue Italia', 'Numéro', 'Domus'],
+  // Testate con cui Andrea ha lavorato davvero (dai crediti dei progetti,
+  // dicembre 2026). Solo nella bio di riserva, usata se quella del pannello
+  // fosse vuota. Non aggiungere testate che non risultano dai crediti.
+  published: ['D la Repubblica', 'The Cold Magazine'],
   disciplines: [
     'Filmmaking',
     'Fashion',
@@ -248,9 +246,8 @@ const customBio = aboutBody.length ? aboutBody : righe((settings.seo || {}).bio)
 const autoSentences = [
   `${SITE.name} is an independent filmmaker based in ${SITE.city}, Italy.`,
   `He works internationally, mostly in fashion, advertising and media.`,
-  `He has been working professionally since ${SITE.since}.`,
   SITE.published.length
-    ? `His work has been selected by ${SITE.published.join(', ')}.`
+    ? `He has worked with ${SITE.published.join(' and ')}.`
     : '',
   projectTitles.length
     ? `Recent projects include ${projectTitles.slice(0, 6).join(', ')}.`
@@ -643,7 +640,7 @@ const projectPages = projectTitles
             year ? ` in ${year}` : '',
             '.',
           ].join(''),
-          `${SITE.name} works internationally as an independent filmmaker, mostly in fashion, advertising and media. He has been working professionally since ${SITE.since}.`,
+          `${SITE.name} works internationally as an independent filmmaker, mostly in fashion, advertising and media.`,
           images.length
             ? `This project page collects ${images.length} image${images.length === 1 ? '' : 's'} from the shoot.`
             : '',
