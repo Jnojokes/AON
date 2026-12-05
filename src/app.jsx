@@ -130,7 +130,7 @@ import * as ReactDOM from 'react-dom/client';
                 vat: '02491850448',
                 privacy: 'PRIVACY',
                 cookie: 'COOKIE',
-                legal: 'NOTE LEGALI',
+                legal: 'LEGAL NOTICE',
                 edition: 'EDITION 01 / BOLD',
             },
             consent: {

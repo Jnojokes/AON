@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MANDARINA DUCK — Andrea Onori</title>
-<meta name="description" content="MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker based in Milan, Italy, shot in ROTTERDAM in 2025. Andrea Onori works internationally as…">
+<meta name="description" content="MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker, director and DOP based in Milan, Italy, shot in ROTTERDAM in 2025. Andrea Onori works…">
 <link rel="canonical" href="https://www.andreaonori.com/work/mandarina-duck">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#000000">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Andrea Onori">
 <meta property="og:title" content="MANDARINA DUCK — Andrea Onori">
-<meta property="og:description" content="MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker based in Milan, Italy, shot in ROTTERDAM in 2025. Andrea Onori works internationally as…">
+<meta property="og:description" content="MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker, director and DOP based in Milan, Italy, shot in ROTTERDAM in 2025. Andrea Onori works…">
 <meta property="og:url" content="https://www.andreaonori.com/work/mandarina-duck">
 <meta property="og:image" content="https://vz-13c73ffe-e6a.b-cdn.net/f783c346-cdcd-46b1-b5ee-c95c4fc33ca8/thumbnail.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -36,6 +36,12 @@
   .meta span:not(:last-child)::after{content:" ·";color:var(--line)}
   .lede{max-width:68ch;margin-bottom:34px}
   .lede p{font-size:15px;color:var(--mute);margin-bottom:10px}
+  .films{display:grid;gap:12px;margin-bottom:28px}
+  .film{width:min(100%, calc(85vh * var(--r)));margin:0 auto;background:#0a0a0a}
+  .film iframe{width:100%;height:100%;border:0;display:block}
+  .credits{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 24px;margin-bottom:34px;font-size:10px}
+  .credits dt{color:var(--mute)}
+  .credits dd{color:var(--fg);letter-spacing:.06em}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
   .grid img{width:100%;height:auto;display:block;background:#0a0a0a}
   .ai{display:inline-block;font-size:9px;border:1px solid var(--accent);color:var(--accent);padding:2px 6px;margin-bottom:14px}
@@ -58,7 +64,7 @@
         "name": "Mandarina Duck"
       },
       "url": "https://www.andreaonori.com/work/mandarina-duck",
-      "description": "MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker based in Milan, Italy, shot in ROTTERDAM in 2025. Andrea Onori works internationally as an independent filmmaker, mostly in fashion, advertising and media. This project page collects 1 image from the shoot. For licensing, full production credits or commissions, contact video@andreaonori.com.",
+      "description": "MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker, director and DOP based in Milan, Italy, shot in ROTTERDAM in 2025. Andrea Onori works internationally as an independent filmmaker, director and DOP, mostly on fashion films and advertising. For licensing, full production credits or commissions, contact video@andreaonori.com.",
       "creator": {
         "@id": "https://www.andreaonori.com/#person"
       },
@@ -71,12 +77,16 @@
         "name": "ROTTERDAM"
       },
       "genre": "CAMPAIGN",
-      "image": [
+      "video": [
         {
-          "@type": "ImageObject",
-          "contentUrl": "https://vz-13c73ffe-e6a.b-cdn.net/f783c346-cdcd-46b1-b5ee-c95c4fc33ca8/thumbnail.jpg",
-          "creditText": "Andrea Onori",
-          "license": "https://www.andreaonori.com/note-legali"
+          "@type": "VideoObject",
+          "name": "MANDARINA DUCK",
+          "description": "MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker, director and DOP based in Milan, Italy, shot in ROTTERDAM in 2025. Andrea Onori works internationally as an independent filmmaker, director and DOP, mostly on fashion films and advertising. For licensing, full production credits or commissions, contact video@andreaonori.com.",
+          "thumbnailUrl": "https://vz-13c73ffe-e6a.b-cdn.net/f783c346-cdcd-46b1-b5ee-c95c4fc33ca8/thumbnail.jpg",
+          "embedUrl": "https://player.mediadelivery.net/embed/788231/f783c346-cdcd-46b1-b5ee-c95c4fc33ca8",
+          "creator": {
+            "@id": "https://www.andreaonori.com/#person"
+          }
         }
       ]
     },
@@ -114,16 +124,24 @@
   <div class="meta mono"><span>ROTTERDAM</span><span>2025</span><span>CAMPAIGN</span></div>
   
   <div class="lede">
-    <p>MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker based in Milan, Italy, shot in ROTTERDAM in 2025.</p>
-    <p>Andrea Onori works internationally as an independent filmmaker, mostly in fashion, advertising and media.</p>
-    <p>This project page collects 1 image from the shoot.</p>
+    <p>MANDARINA DUCK is a campaign project by Andrea Onori, filmmaker, director and DOP based in Milan, Italy, shot in ROTTERDAM in 2025.</p>
+    <p>Andrea Onori works internationally as an independent filmmaker, director and DOP, mostly on fashion films and advertising.</p>
     <p>For licensing, full production credits or commissions, contact video@andreaonori.com.</p>
   </div>
+  <div class="films">
+    <div class="film" style="--r:1.7778;aspect-ratio:1.7778"><iframe src="https://player.mediadelivery.net/embed/788231/f783c346-cdcd-46b1-b5ee-c95c4fc33ca8?autoplay=false&amp;preload=false" title="MANDARINA DUCK" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  </div>
+  <dl class="credits mono">
+    <div><dt>CLIENT</dt><dd>Mandarina Duck</dd></div>
+    <div><dt>FORMAT</dt><dd>Campaign</dd></div>
+    <div><dt>ART DIRECTION</dt><dd>Paolo Santosuosso // Socialrise</dd></div>
+    <div><dt>PRODUCTION</dt><dd>Silvia Gesuelli // BlackFrog</dd></div>
+  </dl>
   <div class="grid">
-    <img src="https://vz-13c73ffe-e6a.b-cdn.net/f783c346-cdcd-46b1-b5ee-c95c4fc33ca8/thumbnail.jpg" alt="MANDARINA DUCK — CAMPAIGN — ROTTERDAM — 2025" loading="eager" decoding="async">
+
   </div>
   <nav class="altri">
-    <div class="mono" style="font-size:10px;color:var(--mute);margin-bottom:10px">Altri progetti</div>
+    <div class="mono" style="font-size:10px;color:var(--mute);margin-bottom:10px">More projects</div>
     <a href="/work/greta-s-garden">GRETA&#39;S GARDEN</a>
     <a href="/work/il-caso-est-radio">IL CASO EST RADIO</a>
     <a href="/work/fw26-invitation">FW26 INVITATION</a>
@@ -132,10 +150,10 @@
     <a href="/work/ypsum">YPSUM</a>
   </nav>
   <footer>
-    <a href="/">← Tutti i progetti</a>
+    <a href="/">← All projects</a>
     <a href="mailto:video@andreaonori.com?subject=Inquiry%20%E2%80%94%20MANDARINA%20DUCK">video@andreaonori.com</a>
     <a href="https://www.instagram.com/andrea__onori" rel="me noopener">@andrea__onori</a>
-    <a href="/note-legali">Note legali</a>
+    <a href="/note-legali">Legal notice</a>
     <span>© 2026 Andrea Onori — P. IVA 02491850448</span>
   </footer>
 </div>

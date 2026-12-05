@@ -45,7 +45,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = {
   origin: 'https://www.andreaonori.com',
   name: 'Andrea Onori',
-  role: 'Filmmaker',
+  // Posizionamento deciso da Andrea (dicembre 2026): solo video, niente
+  // fotografia. Regista e direttore della fotografia, settori fashion e ADV.
+  role: 'Filmmaker, Director & DOP',
+  roleText: 'filmmaker, director and DOP',
+  jobTitles: ['Filmmaker', 'Director', 'Director of Photography'],
   email: 'video@andreaonori.com',
   instagram: 'https://www.instagram.com/andrea__onori',
   instagramHandle: '@andrea__onori',
@@ -67,9 +71,10 @@ const SITE = {
   published: ['D la Repubblica', 'The Cold Magazine'],
   disciplines: [
     'Filmmaking',
-    'Fashion',
+    'Directing',
+    'Cinematography',
+    'Fashion film',
     'Advertising',
-    'Media',
   ],
 };
 
@@ -244,7 +249,7 @@ const aboutBody = righe((media.about || {}).body);
 const customBio = aboutBody.length ? aboutBody : righe((settings.seo || {}).bio);
 
 const autoSentences = [
-  `${SITE.name} is an independent filmmaker based in ${SITE.city}, Italy.`,
+  `${SITE.name} is an independent ${SITE.roleText} based in ${SITE.city}, Italy.`,
   `He works internationally, mostly in fashion, advertising and media.`,
   SITE.published.length
     ? `He has worked with ${SITE.published.join(' and ')}.`
@@ -283,9 +288,9 @@ const projectArticle = (p, aspect) => {
 
 const staticBlock = `        <div class="prerender-fallback">
           <header class="pf-header">
-            <p class="pf-eyebrow">Film-maker · Based in ${esc(SITE.city)}</p>
+            <p class="pf-eyebrow">Based in ${esc(SITE.city)}</p>
             <h1>${esc(SITE.name)}</h1>
-            <p class="pf-role">${esc(SITE.role)} — Fashion · Advertising · Media</p>
+            <p class="pf-role">${esc(SITE.role)} — Fashion · Advertising</p>
             <div class="pf-about">
 ${aboutSentences.map((s) => `              <p>${esc(s)}</p>`).join('\n')}
             </div>
@@ -370,7 +375,7 @@ ${indexList
               <span aria-hidden="true"> · </span>
               <a href="/privacy">Privacy &amp; Cookie Policy</a>
               <span aria-hidden="true"> · </span>
-              <a href="/note-legali">Note legali</a>
+              <a href="/note-legali">Legal notice</a>
             </p>
           </footer>
         </div>`;
@@ -398,7 +403,7 @@ const graph = [
     name: SITE.name,
     url: SITE.origin + '/',
     image: abs(SITE.avatar),
-    jobTitle: SITE.role,
+    jobTitle: SITE.jobTitles,
     description: aboutSentences.slice(0, 3).join(' '),
     email: `mailto:${SITE.email}`,
     nationality: { '@type': 'Country', name: 'Italy' },
@@ -423,7 +428,7 @@ const graph = [
     '@type': 'WebPage',
     '@id': pageId,
     url: SITE.origin + '/',
-    name: `${SITE.name} — Filmmaker, Milan`,
+    name: `${SITE.name} — ${SITE.role} · ${SITE.city}`,
     isPartOf: { '@id': siteId },
     about: { '@id': personId },
     description: aboutSentences.slice(0, 3).join(' '),
@@ -612,10 +617,32 @@ const projectPages = projectTitles
     const slug = slugify(title);
     if (!slug) return null;
 
-    // Tutte le immagini del progetto, senza duplicati e senza i video.
+    // I film del progetto (oggetti con un video Bunny): vanno in pagina come
+    // player e nei dati strutturati come VideoObject.
+    const videos = [];
+    const seenVideo = new Set();
+    for (const e of entries) {
+      for (const it of (e.images || [])) {
+        if (it && typeof it === 'object' && it.video && !seenVideo.has(it.video)) {
+          seenVideo.add(it.video);
+          videos.push({ embed: it.video, poster: it.poster || '', ratio: it.ratio || '16/9', title: (it.title || '').trim() });
+        }
+      }
+    }
+    const posters = new Set(videos.map((v) => v.poster).filter(Boolean));
+
+    // Le immagini del progetto, senza duplicati e senza i fotogrammi dei film
+    // (quelli sono gia' la copertina del player).
     const images = [...new Set(
       entries.flatMap((e) => [coverOf(e), ...((e.images || []).map(coverOf))]).filter(Boolean)
-    )];
+    )].filter((src) => !posters.has(src));
+
+    // Crediti dal pannello (tranne l'anno, che e' gia' nella riga sotto il
+    // titolo). Il ruolo di Andrea arriva da qui quando e' compilato.
+    const credits = (entries.find((e) => Array.isArray(e.credits) && e.credits.length) || {}).credits || [];
+    const creditRows = credits
+      .filter((c) => c && c.label && c.value && !/^year$/i.test(String(c.label).trim()))
+      .map((c) => ({ label: String(c.label).trim(), value: String(c.value).trim() }));
 
     const year = entries.map((e) => e.year).find(Boolean) || '';
     const loc = entries.map((e) => e.location || e.loc).find(Boolean) || '';
@@ -634,27 +661,37 @@ const projectPages = projectTitles
       ? desc.split(/\n+/).map((t) => t.trim()).filter(Boolean)
       : [
           [
-            `${title} is a ${film ? film.toLowerCase().replace(/\s*—\s*/g, ' ') + ' ' : ''}project`,
-            ` by ${SITE.name}, ${SITE.role.toLowerCase()} based in ${SITE.city}, Italy`,
+            (() => {
+              const kind = film
+                ? film.toLowerCase().split(/\s*—\s*/)
+                  .map((w) => ({ adv: 'advertising', doc: 'documentary' }[w] || w)).join(' ') + ' '
+                : '';
+              return `${title} is ${/^[aeiou]/.test(kind || 'project') ? 'an' : 'a'} ${kind}project`;
+            })(),
+            ` by ${SITE.name}, ${SITE.roleText} based in ${SITE.city}, Italy`,
             loc ? `, shot in ${loc}` : '',
             year ? ` in ${year}` : '',
             '.',
           ].join(''),
-          `${SITE.name} works internationally as an independent filmmaker, mostly in fashion, advertising and media.`,
-          images.length
-            ? `This project page collects ${images.length} image${images.length === 1 ? '' : 's'} from the shoot.`
-            : '',
+          `${SITE.name} works internationally as an independent ${SITE.roleText}, mostly on fashion films and advertising.`,
           `For licensing, full production credits or commissions, contact ${SITE.email}.`,
         ].filter(Boolean);
 
     const brand = entries.map(brandOf).find(Boolean) || '';
-    return { title, slug, images, year, loc, film, ai, paragraphs, hasDesc: Boolean(desc), brand, about: aboutBrand(entries) };
+    return { title, slug, images, videos, creditRows, year, loc, film, ai, paragraphs, hasDesc: Boolean(desc), brand, about: aboutBrand(entries) };
   })
   .filter(Boolean);
 
+// "16/9", "4:5" o un numero → larghezza/altezza (come in src/app.jsx).
+const ratioNum = (r) => {
+  const m = String(r || '').match(/^\s*(\d+(?:\.\d+)?)\s*[/:]\s*(\d+(?:\.\d+)?)\s*$/);
+  const n = m ? Number(m[1]) / Number(m[2]) : Number(r);
+  return Number.isFinite(n) && n > 0 ? Number(n.toFixed(4)) : 16 / 9;
+};
+
 const projectPageHtml = (pg, others = []) => {
   const url = `${SITE.origin}/work/${pg.slug}`;
-  const cover = pg.images[0] || SITE.ogImage;
+  const cover = (pg.videos[0] && pg.videos[0].poster) || pg.images[0] || SITE.ogImage;
   const testo = pg.paragraphs.join(' ');
   const metaDesc = (testo.length > 155 ? testo.slice(0, 152).replace(/\s+\S*$/, '') + '…' : testo);
 
@@ -683,6 +720,18 @@ const projectPageHtml = (pg, others = []) => {
         })),
       } : {}),
       ...(pg.ai ? { additionalProperty: AI_PROPERTY } : {}),
+      ...(pg.videos.length ? {
+        video: pg.videos.map((v, i) => ({
+          '@type': 'VideoObject',
+          name: v.title || (pg.videos.length > 1 ? `${pg.title} — film ${i + 1}` : pg.title),
+          description: testo,
+          ...(v.poster ? { thumbnailUrl: v.poster } : {}),
+          embedUrl: v.embed,
+          // uploadDate manca di proposito: serve una data vera (giorno), e i dati
+          // hanno solo l'anno. Si aggiunge quando il pannello avra' la data.
+          creator: { '@id': `${SITE.origin}/#person` },
+        })),
+      } : {}),
     },
     {
       '@type': 'BreadcrumbList',
@@ -735,6 +784,12 @@ const projectPageHtml = (pg, others = []) => {
   .meta span:not(:last-child)::after{content:" ·";color:var(--line)}
   .lede{max-width:68ch;margin-bottom:34px}
   .lede p{font-size:15px;color:var(--mute);margin-bottom:10px}
+  .films{display:grid;gap:12px;margin-bottom:28px}
+  .film{width:min(100%, calc(85vh * var(--r)));margin:0 auto;background:#0a0a0a}
+  .film iframe{width:100%;height:100%;border:0;display:block}
+  .credits{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 24px;margin-bottom:34px;font-size:10px}
+  .credits dt{color:var(--mute)}
+  .credits dd{color:var(--fg);letter-spacing:.06em}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
   .grid img{width:100%;height:auto;display:block;background:#0a0a0a}
   .ai{display:inline-block;font-size:9px;border:1px solid var(--accent);color:var(--accent);padding:2px 6px;margin-bottom:14px}
@@ -757,18 +812,24 @@ ${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, null, 2)
   <div class="lede">
 ${pg.paragraphs.map((t) => `    <p>${esc(t)}</p>`).join('\n')}
   </div>
+${pg.videos.length ? `  <div class="films">
+${pg.videos.map((v, i) => `    <div class="film" style="--r:${ratioNum(v.ratio)};aspect-ratio:${ratioNum(v.ratio)}"><iframe src="${esc(v.embed)}?autoplay=false&amp;preload=false" title="${esc(v.title || pg.title)}${pg.videos.length > 1 ? ' — film ' + (i + 1) : ''}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`).join('\n')}
+  </div>` : ''}
+${pg.creditRows.length ? `  <dl class="credits mono">
+${pg.creditRows.map((c) => `    <div><dt>${esc(c.label)}</dt><dd>${esc(c.value)}</dd></div>`).join('\n')}
+  </dl>` : ''}
   <div class="grid">
 ${pg.images.map((src, i) => `    <img src="${esc(abs(src))}" alt="${esc(pg.title)}${pg.brand ? ' — ' + esc(pg.brand) : ''}${pg.film ? ' — ' + esc(pg.film) : ''}${pg.loc ? ' — ' + esc(pg.loc) : ''}${pg.year ? ' — ' + esc(pg.year) : ''}" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async">`).join('\n')}
   </div>
   ${others.length ? `<nav class="altri">
-    <div class="mono" style="font-size:10px;color:var(--mute);margin-bottom:10px">Altri progetti</div>
+    <div class="mono" style="font-size:10px;color:var(--mute);margin-bottom:10px">More projects</div>
     ${others.map((o) => `<a href="/work/${o.slug}">${esc(o.title)}</a>`).join('\n    ')}
   </nav>` : ''}
   <footer>
-    <a href="/">← Tutti i progetti</a>
+    <a href="/">← All projects</a>
     <a href="mailto:${esc(SITE.email)}?subject=${encodeURIComponent('Inquiry — ' + pg.title)}">${esc(SITE.email)}</a>
     <a href="${esc(SITE.instagram)}" rel="me noopener">${esc(SITE.instagramHandle)}</a>
-    <a href="/note-legali">Note legali</a>
+    <a href="/note-legali">Legal notice</a>
     <span>© ${new Date().getFullYear()} ${esc(SITE.name)} — P. IVA ${esc(SITE.vat)}</span>
   </footer>
 </div>
@@ -868,7 +929,7 @@ ${pg.images.slice(0, 12).map((src, i) => `    <image:image>
 
 const llms = `# ${SITE.name}
 
-> Independent ${SITE.role.toLowerCase()} based in ${SITE.city}, Italy, working internationally in fashion, advertising and media.
+> Independent ${SITE.roleText} based in ${SITE.city}, Italy, working internationally on fashion films and advertising.
 
 ${aboutSentences.join('\n\n')}
 
@@ -888,7 +949,7 @@ ${yearRange ? `\nAll projects listed below: ${yearRange}.\n` : ''}
 ${projectPages
   .map(
     (pg) =>
-      `- [${pg.title}](${SITE.origin}/work/${pg.slug}): ${[pg.loc, pg.year, pg.film].filter(Boolean).join(', ')}${pg.hasDesc ? '' : ' (no written description yet)'}`
+      `- [${pg.title}](${SITE.origin}/work/${pg.slug}): ${[pg.loc, pg.year, pg.film].filter(Boolean).join(', ')}`
   )
   .join('\n')}
 
@@ -902,18 +963,18 @@ ${indexList
 
 ## Work index
 
-| No. | Project | Location | Year | Format | AI-enhanced |
-| --- | ------- | -------- | ---- | ------ | ----------- |
+| No. | Project | Location | Year | Format |
+| --- | ------- | -------- | ---- | ------ |
 ${feed
   .map(
     (p, i) =>
-      `| ${String(i + 1).padStart(2, '0')} | ${p.title || ''} | ${p.location || p.loc || ''} | ${p.year || ''} | ${p.film || ''} | ${p.ai ? 'yes' : 'no'} |`
+      `| ${String(i + 1).padStart(2, '0')} | ${p.title || ''} | ${p.location || p.loc || ''} | ${p.year || ''} | ${p.film || ''} |`
   )
   .join('\n')}
 
 ## Series
 
-${series.map((s) => `- **${s.label || s.id}** — ${(s.images || []).length} images`).join('\n')}
+${series.filter((s) => (s.images || []).length).map((s) => `- **${s.label || s.id}** — ${(s.images || []).length} image${(s.images || []).length === 1 ? '' : 's'}`).join('\n')}
 
 ---
 
