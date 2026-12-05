@@ -40,6 +40,10 @@
           "value": "Campaign"
         },
         {
+          "label": "DOP · EDIT · COLOR",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "ART DIRECTION",
           "value": "Raffaele Cerulo & Jasmine Jessica De Pretto"
         },
@@ -47,7 +51,8 @@
           "label": "SET DESIGN",
           "value": "Alexander Flagella"
         }
-      ]
+      ],
+      "description": "A campaign for Greta Boldini. The set was rebuilt with Sofia Coppola's films as a reference.\nAndrea Onori was the director of photography, and edited and graded the film."
     },
     {
       "url": "media/mugshot-backstage.webp",
@@ -81,6 +86,10 @@
           "value": "Campaign"
         },
         {
+          "label": "DIRECTOR & DOP · EDIT · COLOR",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "WRITTEN BY",
           "value": "Carlo Sabatucci & Andrea Scotto Di Carlo"
         },
@@ -97,7 +106,8 @@
           "value": "Gabriele Vanin"
         }
       ],
-      "logo": "media/logos/est-radio.png"
+      "logo": "media/logos/est-radio.png",
+      "description": "The launch campaign for Est Radio, produced in-house by the station.\nAndrea Onori directed and shot it, then edited and graded it."
     },
     {
       "url": "https://vz-13c73ffe-e6a.b-cdn.net/c7dfcca7-9ffd-4ab1-8a16-4c68a63851f6/thumbnail.jpg",
@@ -130,10 +140,15 @@
           "value": "Teaser"
         },
         {
+          "label": "DOP · EDIT",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "ART DIRECTION & PRODUCTION",
           "value": "Culted"
         }
-      ]
+      ],
+      "description": "An invitation film for Prada's FW26 show, produced by Culted. The whole piece is stop motion, shot in macro from directly above.\nAndrea Onori shot the frames and edited the film."
     },
     {
       "url": "media/fabiana-01.webp",
@@ -169,6 +184,10 @@
           "value": "Social"
         },
         {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "ART DIRECTION",
           "value": "Paolo Santosuosso // Socialrise"
         },
@@ -176,7 +195,8 @@
           "label": "PRODUCTION",
           "value": "Silvia Gesuelli // BlackFrog"
         }
-      ]
+      ],
+      "description": "A short film for Fabiana Filippi during Milan Design Week, when the brand painted its shop window with the pattern of its Pizzo Cardi lace.\nFilmed by Andrea Onori."
     },
     {
       "url": "media/santoni-02.webp",
@@ -212,6 +232,10 @@
           "value": "Campaign"
         },
         {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "ART DIRECTION",
           "value": "Paolo Santosuosso // Socialrise"
         },
@@ -223,7 +247,8 @@
           "label": "1AC",
           "value": "@paq"
         }
-      ]
+      ],
+      "description": "A campaign for Santoni, with art direction by Paolo Santosuosso and production by BlackFrog.\nAndrea Onori shot and edited it."
     },
     {
       "url": "media/ypsum-01.webp",
@@ -245,7 +270,7 @@
         "media/ypsum-carousel.webp"
       ],
       "title": "YPSUM",
-      "year": "2025",
+      "year": "2026",
       "loc": "MILANO",
       "film": "CAMPAIGN — SCREEN",
       "credits": [
@@ -255,14 +280,14 @@
         },
         {
           "label": "YEAR",
-          "value": "2025"
+          "value": "2026"
         },
         {
           "label": "FORMAT",
           "value": "Campaign"
         },
         {
-          "label": "CRAFTED BY",
+          "label": "DIRECTOR & DOP",
           "value": "Andrea Onori & Pasquale Rosa",
           "linkText": "Pasquale Rosa",
           "link": ""
@@ -275,7 +300,8 @@
           "label": "SET DESIGN",
           "value": "Martina Sesso"
         }
-      ]
+      ],
+      "description": "Haircut Mutation is a social campaign to relaunch Ypsum, a professional hair tool made for academies, salons and hairdressers. Three short films, one for each use: curly hair, long hair, wigs.\nThe look is raw and almost clinical: cold greys, bare concrete spaces, still bodies, precise framing.\nAndrea Onori and Pasquale Rosa made it together, from writing to edit."
     },
     {
       "url": "https://vz-13c73ffe-e6a.b-cdn.net/184be4a6-a60e-497a-b876-605f27b004df/thumbnail.jpg",
@@ -308,6 +334,10 @@
           "value": "Editorial"
         },
         {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "ART DIRECTOR & STYLIST",
           "value": "Giorgia Presicce"
         },
@@ -323,7 +353,8 @@
           "label": "AC",
           "value": "Sarah Sardi"
         }
-      ]
+      ],
+      "description": "An editorial film for The Cold Magazine.\nAndrea Onori shot and edited it."
     },
     {
       "url": "https://vz-13c73ffe-e6a.b-cdn.net/a23ce765-4772-4ee3-974b-56ed150dd914/thumbnail.jpg",
@@ -374,10 +405,15 @@
           "value": "ADV"
         },
         {
+          "label": "CAMERA OPERATOR",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "PRODUCTION",
           "value": "Orlandofilm"
         }
-      ]
+      ],
+      "description": "Advertising films for Audemars Piguet, produced by Orlandofilm.\nAndrea Onori worked as camera operator."
     },
     {
       "url": "media/okgiorgio-dj-ginostra.webp",
@@ -426,6 +462,10 @@
           "value": "Documentary"
         },
         {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "WRITTEN BY",
           "value": "Carlo Sabatucci"
         },
@@ -434,7 +474,8 @@
           "value": "Gabriele Vanin"
         }
       ],
-      "logo": "media/logos/est-radio.png"
+      "logo": "media/logos/est-radio.png",
+      "description": "A documentary for Est Radio. Andrea Onori followed Giorgio for five days on Stromboli, between rest and writing music.\nHe shot and edited the film."
     },
     {
       "url": "https://vz-13c73ffe-e6a.b-cdn.net/1ba07f8f-8f02-461d-94f2-7d81950f154f/thumbnail.jpg",
@@ -467,10 +508,15 @@
           "value": "Industrial video"
         },
         {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "PRODUCTION & CREATIVITY",
           "value": "Socialrise"
         }
-      ]
+      ],
+      "description": "An industrial film for Mosaiq Group, shot across the group's factories, telling the story of the group through its plants.\nAndrea Onori shot and edited it."
     },
     {
       "url": "https://vz-13c73ffe-e6a.b-cdn.net/f783c346-cdcd-46b1-b5ee-c95c4fc33ca8/thumbnail.jpg",
@@ -503,6 +549,10 @@
           "value": "Campaign"
         },
         {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "ART DIRECTION",
           "value": "Paolo Santosuosso // Socialrise"
         },
@@ -510,7 +560,8 @@
           "label": "PRODUCTION",
           "value": "Silvia Gesuelli // BlackFrog"
         }
-      ]
+      ],
+      "description": "A campaign for Mandarina Duck, shot in Rotterdam.\nAndrea Onori shot and edited it."
     },
     {
       "url": "https://vz-13c73ffe-e6a.b-cdn.net/e6d9e8f8-7f27-41a8-9e47-286c49b09c7b/thumbnail.jpg",
@@ -543,6 +594,10 @@
           "value": "Editorial"
         },
         {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
+        },
+        {
           "label": "PHOTOGRAPHY",
           "value": "Guglielmo Profeti"
         },
@@ -566,7 +621,8 @@
           "label": "PRODUCTION",
           "value": "Take Off Production"
         }
-      ]
+      ],
+      "description": "An editorial for D la Repubblica about fragility, told through broken porcelain.\nAndrea Onori shot and edited the film."
     },
     {
       "url": "https://vz-13c73ffe-e6a.b-cdn.net/4264cbcf-6db9-4e15-b8aa-dd0e0326156a/thumbnail.jpg",
@@ -592,6 +648,10 @@
         {
           "label": "YEAR",
           "value": "2026"
+        },
+        {
+          "label": "FILMMAKER",
+          "value": "Andrea Onori"
         },
         {
           "label": "PRODUCTION",
@@ -739,7 +799,7 @@
       "num": "06",
       "title": "YPSUM",
       "location": "MILANO",
-      "year": "2025",
+      "year": "2026",
       "image": "media/ypsum-01.webp"
     },
     {
