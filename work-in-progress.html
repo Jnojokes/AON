@@ -123,9 +123,12 @@
         min-height: 100vh; min-height: 100svh;
         display: flex; flex-direction: column;
     }
-    .topbar { border-bottom: 1px solid rgba(255,255,255,.14); background: #161616; }
-    .topbar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 44px; font-size: 11px; color: #fff; }
-    .topbar .right { display: flex; align-items: center; gap: 20px; color: #fff; }
+    /* Dicembre 2026: niente barra, come la home di /versione1. Resta solo il
+       tasto pausa in alto a destra, senza bordo, sopra lo sfondo. */
+    .topbar { background: transparent; }
+    .topbar .wrap { display: flex; justify-content: flex-end; align-items: center; min-height: 44px; padding-top: 8px; font-size: 11px; color: #fff; }
+    .topbar .right { display: flex; align-items: center; color: #fff; }
+    .topbar .pause-lbl { border: 0; min-width: 28px; height: 28px; padding: 0; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
     /* al centro dello schermo */
     .profile {
         margin: auto 0; padding-top: 32px; padding-bottom: 32px;
@@ -174,7 +177,9 @@
 
     /* ── Footer ── */
     /* footer in fondo alla stessa schermata */
-    footer { border-top: 1px solid rgba(255,255,255,.14); padding: 18px 0 20px; background: #161616; }
+    /* Niente barra neanche qui: il testo sta sopra lo sfondo, con un'ombra
+       leggera per restare leggibile. P. IVA e link legali restano (obbligatori). */
+    footer { padding: 18px 0 20px; background: transparent; text-shadow: 0 1px 6px rgba(0,0,0,.6); }
     footer .wrap { display: flex; justify-content: space-between; gap: 10px 16px; flex-wrap: wrap; font-size: 11px; color: rgba(255,255,255,.85); }
     footer a { border-bottom: 1px solid transparent; transition: border-color .3s; }
     footer a:hover { color: var(--fg); border-color: var(--fg); }
@@ -212,7 +217,6 @@
     <div class="hero" id="hero">
         <header class="topbar">
             <div class="wrap">
-                <div class="mono uline">@andrea__onori</div>
                 <div class="mono uline right">
                     <input type="checkbox" id="pause" class="pause-cb" aria-label="Pause the background">
                     <label for="pause" class="pause-lbl" aria-hidden="true"><span class="stop">❚❚</span><span class="play">▶</span></label>
@@ -242,7 +246,7 @@
                 <span class="links">
                     <a href="mailto:video@andreaonori.com">video@andreaonori.com</a>
                     <a href="/privacy">Privacy</a>
-                    <a href="/note-legali">Note legali</a>
+                    <a href="/note-legali">Legal notice</a>
                 </span>
             </div>
         </footer>

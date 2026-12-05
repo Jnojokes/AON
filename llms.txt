@@ -1,6 +1,6 @@
 # Andrea Onori
 
-> Independent filmmaker based in Milan, Italy, working internationally in fashion, advertising and media.
+> Independent filmmaker, director and DOP based in Milan, Italy, working internationally on fashion films and advertising.
 
 It began in Marche, where I was born. Now based in Milan, I work internationally as an independent filmmaker across fashion, advertising and media. I follow each project from the first idea to the final cut, approaching every story as a film of its own, with a sensitivity to detail and an instinct for light.
 
@@ -16,27 +16,28 @@ Emotions rarely arrive with a shape: my craft is building the frame they need to
 ## Disciplines
 
 - Filmmaking
-- Fashion
+- Directing
+- Cinematography
+- Fashion film
 - Advertising
-- Media
 
 ## Project pages
 
 All projects listed below: 2024–2026.
 
-- [GRETA'S GARDEN](https://www.andreaonori.com/work/greta-s-garden): MILANO, 2025, EDITORIAL — CAMPAIGN (no written description yet)
-- [IL CASO EST RADIO](https://www.andreaonori.com/work/il-caso-est-radio): MILANO, 2025, CAMPAIGN (no written description yet)
-- [FW26 INVITATION](https://www.andreaonori.com/work/fw26-invitation): MILANO, 2026, ADV — INVITATION (no written description yet)
-- [PIZZO CARDI DW](https://www.andreaonori.com/work/pizzo-cardi-dw): MILANO, 2025, SOCIAL (no written description yet)
-- [BACK TO OFFICE](https://www.andreaonori.com/work/back-to-office): MILANO, 2025, CAMPAIGN (no written description yet)
-- [YPSUM](https://www.andreaonori.com/work/ypsum): MILANO, 2025, CAMPAIGN — SCREEN (no written description yet)
-- [CUM CLOSER](https://www.andreaonori.com/work/cum-closer): 2026, EDITORIAL (no written description yet)
-- [AUDEMARS PIGUET](https://www.andreaonori.com/work/audemars-piguet): STUDIO FERRANTE APORTI, 2024, ADV (no written description yet)
-- [IN VACANZA A STROMBOLI CON OKGIORGIO](https://www.andreaonori.com/work/in-vacanza-a-stromboli-con-okgiorgio): STROMBOLI, 2025, DOC — LIVE (no written description yet)
-- [MOSAIQ GROUP](https://www.andreaonori.com/work/mosaiq-group): 2024, CAMPAIGN — INDUSTRIAL (no written description yet)
-- [MANDARINA DUCK](https://www.andreaonori.com/work/mandarina-duck): ROTTERDAM, 2025, CAMPAIGN (no written description yet)
-- [FRAGILE](https://www.andreaonori.com/work/fragile): 2026, EDITORIAL (no written description yet)
-- [NEIT X YAPA — ANTIPAROS](https://www.andreaonori.com/work/neit-x-yapa-antiparos): ANTIPAROS, 2026 (no written description yet)
+- [GRETA'S GARDEN](https://www.andreaonori.com/work/greta-s-garden): MILANO, 2025, EDITORIAL — CAMPAIGN
+- [IL CASO EST RADIO](https://www.andreaonori.com/work/il-caso-est-radio): MILANO, 2025, CAMPAIGN
+- [FW26 INVITATION](https://www.andreaonori.com/work/fw26-invitation): MILANO, 2026, ADV — INVITATION
+- [PIZZO CARDI DW](https://www.andreaonori.com/work/pizzo-cardi-dw): MILANO, 2025, SOCIAL
+- [BACK TO OFFICE](https://www.andreaonori.com/work/back-to-office): MILANO, 2025, CAMPAIGN
+- [YPSUM](https://www.andreaonori.com/work/ypsum): MILANO, 2025, CAMPAIGN — SCREEN
+- [CUM CLOSER](https://www.andreaonori.com/work/cum-closer): 2026, EDITORIAL
+- [AUDEMARS PIGUET](https://www.andreaonori.com/work/audemars-piguet): STUDIO FERRANTE APORTI, 2024, ADV
+- [IN VACANZA A STROMBOLI CON OKGIORGIO](https://www.andreaonori.com/work/in-vacanza-a-stromboli-con-okgiorgio): STROMBOLI, 2025, DOC — LIVE
+- [MOSAIQ GROUP](https://www.andreaonori.com/work/mosaiq-group): 2024, CAMPAIGN — INDUSTRIAL
+- [MANDARINA DUCK](https://www.andreaonori.com/work/mandarina-duck): ROTTERDAM, 2025, CAMPAIGN
+- [FRAGILE](https://www.andreaonori.com/work/fragile): 2026, EDITORIAL
+- [NEIT X YAPA — ANTIPAROS](https://www.andreaonori.com/work/neit-x-yapa-antiparos): ANTIPAROS, 2026
 
 ## Selected projects
 - **GRETA'S GARDEN** — MILANO, 2025
@@ -55,26 +56,25 @@ All projects listed below: 2024–2026.
 
 ## Work index
 
-| No. | Project | Location | Year | Format | AI-enhanced |
-| --- | ------- | -------- | ---- | ------ | ----------- |
-| 01 | GRETA'S GARDEN | MILANO | 2025 | EDITORIAL — CAMPAIGN | no |
-| 02 | IL CASO EST RADIO | MILANO | 2025 | CAMPAIGN | no |
-| 03 | FW26 INVITATION | MILANO | 2026 | ADV — INVITATION | no |
-| 04 | PIZZO CARDI DW | MILANO | 2025 | SOCIAL | no |
-| 05 | BACK TO OFFICE | MILANO | 2025 | CAMPAIGN | no |
-| 06 | YPSUM | MILANO | 2025 | CAMPAIGN — SCREEN | no |
-| 07 | CUM CLOSER |  | 2026 | EDITORIAL | no |
-| 08 | AUDEMARS PIGUET | STUDIO FERRANTE APORTI | 2024 | ADV | no |
-| 09 | IN VACANZA A STROMBOLI CON OKGIORGIO | STROMBOLI | 2025 | DOC — LIVE | no |
-| 10 | MOSAIQ GROUP |  | 2024 | CAMPAIGN — INDUSTRIAL | no |
-| 11 | MANDARINA DUCK | ROTTERDAM | 2025 | CAMPAIGN | no |
-| 12 | FRAGILE |  | 2026 | EDITORIAL | no |
-| 13 | NEIT X YAPA — ANTIPAROS | ANTIPAROS | 2026 |  | no |
+| No. | Project | Location | Year | Format |
+| --- | ------- | -------- | ---- | ------ |
+| 01 | GRETA'S GARDEN | MILANO | 2025 | EDITORIAL — CAMPAIGN |
+| 02 | IL CASO EST RADIO | MILANO | 2025 | CAMPAIGN |
+| 03 | FW26 INVITATION | MILANO | 2026 | ADV — INVITATION |
+| 04 | PIZZO CARDI DW | MILANO | 2025 | SOCIAL |
+| 05 | BACK TO OFFICE | MILANO | 2025 | CAMPAIGN |
+| 06 | YPSUM | MILANO | 2025 | CAMPAIGN — SCREEN |
+| 07 | CUM CLOSER |  | 2026 | EDITORIAL |
+| 08 | AUDEMARS PIGUET | STUDIO FERRANTE APORTI | 2024 | ADV |
+| 09 | IN VACANZA A STROMBOLI CON OKGIORGIO | STROMBOLI | 2025 | DOC — LIVE |
+| 10 | MOSAIQ GROUP |  | 2024 | CAMPAIGN — INDUSTRIAL |
+| 11 | MANDARINA DUCK | ROTTERDAM | 2025 | CAMPAIGN |
+| 12 | FRAGILE |  | 2026 | EDITORIAL |
+| 13 | NEIT X YAPA — ANTIPAROS | ANTIPAROS | 2026 |  |
 
 ## Series
 
-- **ABOUT ME** — 0 images
-- **SUPER8** — 1 images
+- **SUPER8** — 1 image
 - **STORYBOARD** — 6 images
 - **FRAMES** — 5 images
 
