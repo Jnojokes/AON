@@ -436,9 +436,8 @@ mantenere. Da valutare solo se il report brandizzato fa parte dell'offerta.
 - Alt dei reel: da «Motion frame 03» a titoli ricavati dal contenuto.
 - Titoli delle immagini in sitemap: **da 19 generici su 49 a zero**.
 - Favicon, apple-touch-icon e manifest reali al posto del quadrato nero.
-- Claim stampa (Vogue Italia · Numéro · Domus), confermato dal cliente,
-  reso coerente: ora la fonte unica è `settings.seo.bio` dal pannello.
-  Era rimasto solo nell'HTML committato e sarebbe sparito al deploy successivo.
+- Claim stampa: la vecchia frase sulle testate non era vera ed è stata tolta
+  (dicembre 2026). Restano solo le testate che risultano dai crediti dei progetti.
 
 ### Guida
 - `Guida-Pannello-Admin-AON.pdf` — 16 pagine, italiano, 16 screenshot reali.
@@ -536,6 +535,6 @@ telefono e desktop, e la deduplica di tre coppie di PNG identici byte per byte.
 
 ### 6.4 Profili collegati
 `sameAs` nel JSON-LD contiene **solo Instagram**. È il segnale di entità più
-debole del sito: aggiungere Vimeo, Behance, LinkedIn o le pagine delle uscite su
-Vogue/Numéro/Domus aiuterebbe i motori a collegare le menzioni sparse a una sola
+debole del sito: aggiungere Vimeo, LinkedIn o le pagine delle uscite reali
+aiuterebbe i motori a collegare le menzioni sparse a una sola
 persona — ed è esattamente ciò che rende citabile un claim.

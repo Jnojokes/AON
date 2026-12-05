@@ -50,7 +50,7 @@ import * as ReactDOM from 'react-dom/client';
                 eyebrow: 'FILM-MAKER · BASED IN MILAN',
                 nameFirst: 'Andrea',
                 nameLast: 'Onori',
-                handle: '@andrea__onori · ESTABLISHED MMXVIII',
+                handle: '@andrea__onori',
                 disciplines: 'EDITORIAL · PORTRAIT · PERSONAL WORK.',
                 siteLabel: '↗ ANDREAONORI.COM',
                 siteUrl: 'https://www.andreaonori.com/',

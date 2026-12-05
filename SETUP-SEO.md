@@ -135,8 +135,6 @@ Questi migliorano concretamente i dati strutturati e il testo che i modelli cita
 
 | Cosa | Perché serve | Dove finisce |
 |---|---|---|
-| **Conferma su "Vogue Italia · Numéro · Domus"** | è già scritto sul sito e ora anche in `llms.txt` e nel testo About. Se non è verificabile va tolto: è esattamente la frase che un'AI ripeterà | `scripts/prerender.mjs` → `SITE.published` |
-| **Anno di inizio attività** | oggi dedotto da "ESTABLISHED MMXVIII" → 2018 | `SITE.since` |
 | **Altri profili** (Vimeo, Behance, LinkedIn, IMDb) | il `sameAs` è il segnale più forte per far capire ai motori che le menzioni sparse sono la stessa persona. Oggi c'è solo Instagram | `SITE.instagram` / `sameAs` |
 | **Quali progetti sono clienti e quali lavori personali** | cambia come vanno descritti | testo About |
 | **Indirizzo studio e P. IVA** | per l'informativa privacy (obbligatorio) e per valutare se `ProfessionalService` è legittimo | `privacy.html` §1 |

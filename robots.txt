@@ -1,13 +1,9 @@
 # andreaonori.com
 #
-# NOTA SUL FUNZIONAMENTO DI QUESTO FILE
-# Un crawler legge SOLO il gruppo che nomina il suo user-agent. Se esiste un
-# gruppo "User-agent: GPTBot", GPTBot ignora completamente il gruppo "*" — per
-# questo ogni gruppo qui sotto ripete i propri Disallow. Ometterli avrebbe
-# aperto /admin-edits e /api/ a tutti i bot elencati.
-# Righe User-agent consecutive condividono lo stesso blocco di regole.
+# Nota tecnica: un crawler legge solo il gruppo che nomina il suo user-agent
+# e ignora il gruppo "*". Per questo ogni gruppo ripete i propri Disallow.
 
-# ── Motori di ricerca ────────────────────────────────────────────────────────
+# Motori di ricerca
 User-agent: *
 Allow: /
 Disallow: /admin-edits
@@ -15,10 +11,7 @@ Disallow: /admin-edits.html
 Disallow: /api/
 Disallow: /POST/
 
-# ── Motori generativi: recupero e citazione ──────────────────────────────────
-# Questi bot leggono la pagina per rispondere a una domanda adesso, e possono
-# citare e linkare la fonte. Per un filmmaker che vuole essere trovato,
-# bloccarli sarebbe controproducente.
+# Ricerca e citazione nelle AI (leggono la pagina quando qualcuno fa una domanda)
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
 User-agent: Claude-SearchBot
@@ -34,25 +27,7 @@ Disallow: /admin-edits.html
 Disallow: /api/
 Disallow: /POST/
 
-# ── Crawler di addestramento ─────────────────────────────────────────────────
-# Questi ingeriscono i contenuti nei pesi del modello, senza citazione e senza
-# traffico di ritorno. Per un filmmaker è una scelta sui diritti delle proprie
-# immagini, non una scelta SEO — e qui il portfolio contiene lavoro su
-# commissione per Santoni, Fabiana Filippi, Greta Boldini e altri, i cui
-# contratti non autorizzano l'uso per l'addestramento di modelli.
-#
-# Sono quindi esclusi. La riserva corrispondente è espressa in forma leggibile
-# a macchina dai meta tdm-reservation delle pagine e per esteso in
-# /note-legali (art. 4 Dir. UE 2019/790, art. 70-quater L. 633/1941).
-#
-# Attenzione a non confondere i due gruppi: qui sopra i crawler di ricerca e
-# citazione restano CONSENTITI, quindi il sito continua a essere trovato e
-# citato da ChatGPT, Claude e Perplexity. È il blocco qui sotto che impedisce
-# solo di finire nei dataset di addestramento.
-#
-# Google-Extended riguarda solo Gemini e l'addestramento: escluderlo non ha
-# alcun effetto sull'indicizzazione in Google Search. Applebot-Extended vale lo
-# stesso per Apple Intelligence, ed è distinto da Applebot qui sopra (ricerca).
+# Addestramento delle AI: possono leggere i testi, non immagini e video.
 User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: anthropic-ai
@@ -72,10 +47,15 @@ User-agent: AI2Bot
 User-agent: Omgilibot
 User-agent: PetalBot
 User-agent: Webzio-Extended
-Disallow: /
+Allow: /
+Disallow: /media/
+Disallow: /andrea.jpg
+Disallow: /admin-edits
+Disallow: /admin-edits.html
+Disallow: /api/
+Disallow: /POST/
 
-# Indice in linguaggio naturale pensato per i motori generativi.
-# Non è una direttiva standard: i crawler che non la conoscono la ignorano.
+# Indice in linguaggio naturale per le AI (non è una direttiva standard).
 Llms: https://www.andreaonori.com/llms.txt
 
 Sitemap: https://www.andreaonori.com/sitemap.xml
