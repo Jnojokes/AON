@@ -639,7 +639,7 @@
       "title": "NEIT X YAPA — ANTIPAROS",
       "year": "2026",
       "loc": "ANTIPAROS",
-      "film": "",
+      "film": "DOC",
       "credits": [
         {
           "label": "CLIENT",
@@ -650,6 +650,10 @@
           "value": "2026"
         },
         {
+          "label": "FORMAT",
+          "value": "Documentary"
+        },
+        {
           "label": "FILMMAKER",
           "value": "Andrea Onori"
         },
@@ -658,7 +662,8 @@
           "value": "Bravò Studio"
         }
       ],
-      "logo": "media/logos/neit.svg"
+      "logo": "media/logos/neit.svg",
+      "description": "A short documentary about Neit x Yapa, a collaboration between a restaurant and a whisky brand on Antiparos, Greece.\nAndrea Onori shot and edited it."
     }
   ],
   "motion": [
