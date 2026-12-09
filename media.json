@@ -924,8 +924,8 @@
       "autoplay": "AUTOPLAY"
     },
     "feedReel": {
-      "video": "media/showreel-segnaposto.mp4",
-      "poster": "media/showreel-poster.jpg",
+      "video": "https://vz-13c73ffe-e6a.b-cdn.net/447d0449-d8cb-4b79-91c2-71d88de48f95/play_1080p.mp4",
+      "poster": "media/showreel-muto-poster.jpg",
       "label": "SHOWREEL"
     },
     "footer": {
